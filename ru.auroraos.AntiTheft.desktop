@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=ru.auroraos.AntiTheft
+Exec=/usr/bin/ru.auroraos.AntiTheft
+Name=AntiTheft
+Name[ru]=AntiTheft
+
+[X-Application]
+Permissions=Sensors;PushNotifications;DeviceInfo;
+OrganizationName=ru.auroraos
+ApplicationName=AntiTheft
+ExecDBus=/usr/bin/ru.auroraos.AntiTheft
